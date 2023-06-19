@@ -28,6 +28,7 @@ API de autenticação para o sistema front-end de testes para exame de admissão
     }
 
 **Rotas**
+
 localhost:8001/api/signup
 localhost:8001/api/login
 localhost:8001/api/logout
